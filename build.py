@@ -117,10 +117,10 @@ def clip(shape, body):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    save("logo.svg", 1000, 1000, mark())
-    save("logo-round.svg", 1000, 1000, clip('<rect width="1000" height="1000" rx="225"/>', mark()))
+    save("logo-square.svg", 1000, 1000, mark())
+    save("logo-rounded.svg", 1000, 1000, clip('<rect width="1000" height="1000" rx="225"/>', mark()))
     save("logo-circle.svg", 1414, 1414, clip('<circle cx="500" cy="500" r="707"/>', mark(bleed=207)), -207, -207)
-    save("logo-gray.svg", 1000, 1000, mark("#313131", "#5e5e5e"))
+    save("logo-square-gray.svg", 1000, 1000, mark("#313131", "#5e5e5e"))
 
     tiles = "".join(rect(i * 500, 0, 500, 500, c) for i, c in enumerate((PURPLE, BLUE, BLACK, WHITE)))
     save("banner.svg", 2000, 500, tiles + glyphs([(0, 0), (500, 0), (1000, 0), (1500, 0)]))
