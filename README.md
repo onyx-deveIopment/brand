@@ -18,5 +18,5 @@ File names are permanent: renaming one breaks the sites that link to it.
 
 Colors: purple `#9000ff`, blue `#006aff`, black `#000000`, white `#ffffff`.
 
-All letters are drawn as shapes, so no font is needed. To change something, edit
-`build.py` (or `letters.py` for the small letters) and run `python3 build.py`.
+All letters are drawn as shapes, so no font is needed. To change a logo, edit its SVG
+file. The same shapes appear in several files, so change them all to match.
